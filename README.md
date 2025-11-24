@@ -1,13 +1,13 @@
 # Nth-PrimeNumber
 This Java program calculates and prints the Nth prime number.
-# Nth Prime Number (Java)
 
+# Nth Prime Number (Java) 
 This Java program calculates and prints the Nth prime number based on the value entered by the user.  
 It is a simple console-based project designed to practice loops, prime checking logic, and number handling in Java.
 
 ---
 
-## 📌 Features
+## 📌 Features of This Program
 
 - Accepts any user defined positive integer let say N.
 - Finds the N-th prime number.
@@ -20,7 +20,7 @@ It is a simple console-based project designed to practice loops, prime checking 
 
 - Core Java (java)  
 - Basic loops Concept 
-- Condition checking.  
+- Conditions checking.  
 
 ---
 
